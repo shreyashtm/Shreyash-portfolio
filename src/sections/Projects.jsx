@@ -9,9 +9,10 @@ const PROJECTS = [
     accent: 'var(--crimson)',
     description:
       'Production-ready ML pipeline for retail demand forecasting and pricing optimization using the Corporacion Favorita dataset.',
-    metric: '45%',
-    metricLabel: 'MAE reduction over baseline',
+    metric: '45%+',
+    metricLabel: 'Lower forecast error than a simple average',
     highlights: [
+      'Forecast error (MAE) 54% below a simple overall average, and 22% below a per store-item average.',
       'Forecasting pipeline across stores, product families, promotions, and temporal signals.',
       'Elasticity insights to reason about product-level pricing decisions.',
       'Revenue simulation engine for quantifying pricing tradeoffs before rollout.',
