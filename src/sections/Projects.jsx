@@ -8,14 +8,14 @@ const PROJECTS = [
     status: 'Completed',
     accent: 'var(--crimson)',
     description:
-      'Production-ready ML pipeline for retail demand forecasting and pricing optimization using the Corporacion Favorita dataset.',
-    metric: '45%+',
-    metricLabel: 'Lower forecast error than a simple average',
+      'End-to-end ML pipeline for retail demand forecasting and promotion analysis using the Corporacion Favorita dataset.',
+    metric: '22%',
+    metricLabel: 'Lower forecast error than a per store-item average',
     highlights: [
       'Forecast error (MAE) 54% below a simple overall average, and 22% below a per store-item average.',
       'Forecasting pipeline across stores, product families, promotions, and temporal signals.',
-      'Elasticity insights to reason about product-level pricing decisions.',
-      'Revenue simulation engine for quantifying pricing tradeoffs before rollout.',
+      'Directional promotion-elasticity estimates per product family and store cluster.',
+      'Revenue simulation comparing discount levels for each product segment.',
     ],
     tags: ['Python', 'Scikit-learn', 'Pandas', 'Time Series', 'Unit Testing'],
     github: 'https://github.com/shreyashtm/retail-demand-pricing',
@@ -28,7 +28,7 @@ const PROJECTS = [
     description:
       'ARIMA and LSTM forecasting models deployed to predict electricity consumption across operational systems at scale.',
     metric: '15%',
-    metricLabel: 'Forecast accuracy improvement',
+    metricLabel: 'MAPE improvement over manual approaches',
     highlights: [
       'End-to-end time-series analysis, data preparation, feature engineering, and validation.',
       'Forecast reliability and uncertainty communicated to non-technical stakeholders.',
@@ -36,6 +36,23 @@ const PROJECTS = [
     ],
     tags: ['ARIMA', 'LSTM', 'Python', 'Capacity Planning', 'Production'],
     github: null,
+  },
+  {
+    title: 'Natural-Language Shopping Assistant',
+    eyebrow: 'Generative AI · Backend',
+    status: 'Personal Project',
+    accent: 'var(--carmine)',
+    description:
+      'FastAPI and LLM-based shopping assistant, built with Claude Code. The LLM interprets each query while retrieval and filtering run in deterministic Python.',
+    metric: '300+',
+    metricLabel: 'pytest tests, including API contract tests',
+    highlights: [
+      'Stateless backend layered into routes, services and adapters.',
+      'Swappable LLM providers (Anthropic, OpenRouter, local Ollama) behind one interface.',
+      'Provider fallback and a keyword-only degraded mode.',
+    ],
+    tags: ['Python', 'FastAPI', 'LLM APIs', 'Embeddings', 'pytest'],
+    github: 'https://github.com/shreyashtm/shopping-assist',
   },
   {
     title: 'Privacy-Aware AI Finance Analyst',

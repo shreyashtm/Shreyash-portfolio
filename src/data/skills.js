@@ -2,12 +2,12 @@ export const SKILL_GROUPS = [
   {
     category: 'Data Engineering',
     summary: 'Preparing reliable analytical datasets and production-ready pipelines.',
-    skills: ['Python', 'SQL', 'Pandas', 'NumPy', 'PostgreSQL', 'MySQL', 'MongoDB', 'R'],
+    skills: ['Python', 'SQL', 'Pandas', 'NumPy', 'PostgreSQL', 'MySQL', 'MongoDB', 'R', 'FastAPI'],
   },
   {
     category: 'Forecasting & ML',
     summary: 'Building, validating, and communicating models for operational decisions.',
-    skills: ['Scikit-learn', 'ARIMA', 'LSTM', 'Random Forest', 'Isolation Forest', 'Feature Engineering', 'Anomaly Detection', 'Time-Series Forecasting'],
+    skills: ['Scikit-learn', 'ARIMA', 'LSTM', 'Random Forest', 'Isolation Forest', 'Feature Engineering', 'Anomaly Detection', 'Time-Series Forecasting', 'LLM APIs', 'RAG'],
   },
   {
     category: 'BI & Decision Systems',
@@ -17,7 +17,7 @@ export const SKILL_GROUPS = [
   {
     category: 'Reliability',
     summary: 'Keeping analytical outputs explainable, documented, and stable.',
-    skills: ['Data Quality', 'Validation Protocols', 'Data Integrity', 'SLA Awareness', 'Documentation'],
+    skills: ['Data Quality', 'Validation Protocols', 'Data Integrity', 'SLA Awareness', 'Documentation', 'pytest', 'Selenium'],
   },
 ]
 

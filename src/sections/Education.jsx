@@ -13,11 +13,11 @@ export default function Education() {
           <div className="education__inner">
             <div className="education__degree">
               <h3>B.Tech</h3>
-              <span className="education__field">Computer Science</span>
+              <span className="education__field">Computer Science and Engineering</span>
             </div>
             <div className="education__divider" />
             <div className="education__details">
-              <p className="education__school">SGGSIE&T Nanded, Maharashtra</p>
+              <p className="education__school">SGGSIE&T Nanded, Maharashtra · 2017–2021</p>
               <p className="education__note">
                 Foundation for a career at the intersection of software
                 engineering and applied data science.
