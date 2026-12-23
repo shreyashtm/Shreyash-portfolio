@@ -1,32 +1,5 @@
-import { useState } from 'react'
+import CareerLine from './CareerLine'
 import './Experience.css'
-
-const CAREER_ARC = [
-  {
-    period: 'Year 1–2',
-    phase: 'Execution',
-    description:
-      'Unified multi-vendor BMS sensor data (BACnet/Modbus) into a single analytics schema, and built the first energy load forecasting model on top of it.',
-  },
-  {
-    period: 'Year 2–3',
-    phase: 'Ownership',
-    description:
-      'Anomaly detection on live sensor streams and predictive maintenance scoring — deciding what counts as "real" versus noise. Colleagues started checking with me before escalating.',
-  },
-  {
-    period: 'Year 3–4',
-    phase: 'Translation',
-    description:
-      'Diagnosed control-loop inefficiencies for commissioning engineers and built comfort/occupancy analytics for facility managers. People came to me to interpret, not just compute.',
-  },
-  {
-    period: 'Year 4',
-    phase: 'Influence',
-    description:
-      'Strategic fleet dashboards for product and roadmap decisions. Dual-audience BI serving both facility ops and internal stakeholders from one unified data layer.',
-  },
-]
 
 const EXPERIENCE = [
   {
@@ -42,7 +15,6 @@ const EXPERIENCE = [
       'Built and deployed ARIMA and LSTM forecasting models for energy load prediction, including rolling-window validation and stakeholder-facing reliability communication.',
       'Designed strategic fleet dashboards and dual-audience BI systems serving both facility operations and internal product stakeholders.',
     ],
-    arc: CAREER_ARC,
   },
   {
     company: 'Zappkode Solutions',
@@ -61,8 +33,6 @@ const EXPERIENCE = [
 ]
 
 export default function Experience() {
-  const [arcOpen, setArcOpen] = useState(false)
-
   return (
     <section id="experience" className="experience">
       <div className="container">
@@ -100,47 +70,11 @@ export default function Experience() {
                   <li key={b}>{b}</li>
                 ))}
               </ul>
-
-              {job.arc && (
-                <div
-                  className={`experience__arc ${arcOpen ? 'experience__arc--open' : ''}`}
-                  onClick={() => { if (window.innerWidth <= 768) setArcOpen((v) => !v) }}
-                >
-                  <div className="experience__arc-toggle">
-                    <span className="experience__arc-label">Career Progression</span>
-                    <span className="experience__arc-summary">
-                      {job.arc.map((b, j) => (
-                        <span key={b.phase}>
-                          {b.phase}{j < job.arc.length - 1 ? ' → ' : ''}
-                        </span>
-                      ))}
-                    </span>
-                    <span className="experience__arc-chevron">↓</span>
-                  </div>
-                  <div className="experience__arc-collapse">
-                  <div className="experience__arc-timeline">
-                    {job.arc.map((block, j) => (
-                      <div className="experience__arc-block" key={block.phase}>
-                        <div className="experience__arc-marker">
-                          <span className="experience__arc-dot" />
-                          {j < job.arc.length - 1 && <span className="experience__arc-line" />}
-                        </div>
-                        <div className="experience__arc-body">
-                          <div className="experience__arc-header">
-                            <span className="experience__arc-period">{block.period}</span>
-                            <span className="experience__arc-phase">{block.phase}</span>
-                          </div>
-                          <p className="experience__arc-desc">{block.description}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                  </div>
-                </div>
-              )}
             </article>
           ))}
         </div>
+
+        <CareerLine />
       </div>
     </section>
   )
